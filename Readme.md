@@ -7,7 +7,6 @@ It lets users view products, add them to a cart, increase/decrease quantities, a
 
 ## 📸 Screenshots
 
-> Make sure you keep these screenshots in the `public/` folder (you can rename if needed).
 > <img src="client_ecom\public\Screenshot 2025-10-30 160942.png" width="600"/>
 
 ---
@@ -16,7 +15,7 @@ It lets users view products, add them to a cart, increase/decrease quantities, a
 
 ---
 
-<img src="client_ecom\public\Screenshot 2025-10-30 161034.pngg" width="600"/>
+<img src="client_ecom\public\Screenshot 2025-10-30 161034.png" width="600"/>
 
 ---
 
