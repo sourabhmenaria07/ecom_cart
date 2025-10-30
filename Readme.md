@@ -8,13 +8,21 @@ It lets users view products, add them to a cart, increase/decrease quantities, a
 ## 📸 Screenshots
 
 > Make sure you keep these screenshots in the `public/` folder (you can rename if needed).
+> <img src="client_ecom\public\Screenshot 2025-10-30 160942.png" width="600"/>
 
-| Section              | Preview                                                              |
-| -------------------- | -------------------------------------------------------------------- |
-| 🏠 Product List Page | ![Product List](client_ecom\public\Screenshot 2025-10-30 160942.png) |
-| 🛒 Cart Page         | ![Cart Page](public/Screenshot%202025-10-29%20001500.png)            |
-| 💳 Checkout Page     | ![Checkout Page](public/checkout.png)                                |
-| 🧾 Order Receipt     | ![Receipt Page](public/receipt.png)                                  |
+---
+
+<img src="client_ecom\public\Screenshot 2025-10-30 161003.png" width="600"/>
+
+---
+
+<img src="client_ecom\public\Screenshot 2025-10-30 161034.pngg" width="600"/>
+
+---
+
+<img src="client_ecom\public\Screenshot 2025-10-30 161052.png" width="600"/>
+
+---
 
 --
 
@@ -49,36 +57,47 @@ It lets users view products, add them to a cart, increase/decrease quantities, a
 
 ## Clone the Project
 
-````bash
+```bash
 git clone https://github.com/sourabhmenaria07/ecom_cart.git
 cd ecom_cart
+```
 
 ## Setup the Backend
+
 ```bash
 cd server_ecom
 npm install
+```
 
 ## Create a .env file:
+
 ```bash
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/ecommerce
+```
 
 ## Start the server:]
+
 ```bash
 npm run dev
+```
 
 ## Setup the Frontend
+
 ```bash
 cd ../client_ecom
 npm install
+```
 
 ## Create a .env file:
+
 ```bash
 VITE_API_URL=http://localhost:5000/api
+```
 
 ## Start the React app:
+
 ```bash
 npm run dev
 
-
-````
+```
